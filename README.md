@@ -24,3 +24,4 @@ https://raw.githubusercontent.com/PraxisUnterwegs/PyNoti-assets/main/media/pynot
 - `media/pynoti-semantic-source.gif`
 - `media/pynoti-metadata.gif`
 - `media/pynoti-icon.png`
+- `media/pynoti-logo.png`
